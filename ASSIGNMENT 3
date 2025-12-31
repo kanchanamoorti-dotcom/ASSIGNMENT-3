@@ -1,0 +1,48 @@
+Find a number is Odd or Even using Ternary and Arithmetic Operators:
+Here are simple examples that use arithmetic (%) and the ternary operator to check whether a number is Odd or Even
+Example in C / C++
+#include <stdio.h>
+
+int main() {
+    int n = 7;
+
+    // Using arithmetic (%) and ternary operator
+    (n % 2 == 0) ? printf("Even") : printf("Odd");
+
+    return 0;
+}
+
+Explanation:
+n % 2 checks the remainder when dividing by 2
+If remainder is 0 → Even, otherwise → Odd
+Example in Python:
+(number % 2 == 0) ? Even : Odd
+
+Write program using Logical Operators:
+Here is a simple program to find whether a number is Odd or Even using Logical Operators.
+#include <stdio.h>
+
+int main() {
+    int n;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    // Using logical operator !
+    if (!(n % 2))
+        printf("Even");
+    else
+        printf("Odd");
+
+    return 0;
+}
+
+How it works:
+n % 2 gives remainder
+For even numbers, n % 2 → 0
+Logical NOT !0 → 1 (true)
+So !(n % 2) becomes true for even numbers
+
+Logic Summary:
+!(number % 2) → Even
+(number % 2) → Odd
